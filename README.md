@@ -1,4 +1,4 @@
-# claude-skills
+# rayan-claude-skills
 
 A plugin marketplace holding custom Claude skills, installable straight from
 this repository.
@@ -9,8 +9,12 @@ Open **Plugins** in the Claude sidebar (claude.ai/plugins), click "+", choose
 to add a marketplace from a repository, and enter:
 
 ```
-Rayan12396/claude-skills
+Rayan12396/rayan-claude-skills
 ```
+
+Note: a marketplace is identified by its **repository** name, so this repo
+can't be called `claude-skills` — that collides with other marketplaces
+hosted in repos of the same name.
 
 Then install the **rayan-skills** plugin from it. Every skill in the plugin
 arrives at once.
@@ -59,9 +63,10 @@ If they drift apart, installs fail with
 `Plugin "<name>" not found in marketplace`.
 
 Plugin names must not start with `claude-`, `anthropic-`, `anthropics-` or
-`cc-plugin-` — those are reserved. (The *repository* name is unrestricted,
-which is why this repo can be called `claude-skills` while the plugin inside
-it is called `rayan-skills`.)
+`cc-plugin-` — those are reserved. (The *repository* name is unrestricted by
+that rule, which is why this repo can carry `claude` in its name while the
+plugin inside it is called `rayan-skills`. The repo name still has to be
+unique across the marketplaces you add, as explained above.)
 
 ## Publishing updates
 

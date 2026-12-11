@@ -1,11 +1,18 @@
 {
   "name": "rayan-skills",
-  "description": "A bundle of custom skills",
-  "version": "0.1.0",
+  "description": "Brand-building toolkit: marketing, copy, social, video production, image and poster design, and presentation skills",
+  "version": "0.2.0",
   "author": {
     "name": "Rayan12396",
     "url": "https://github.com/Rayan12396"
   },
   "repository": "https://github.com/Rayan12396/rayan-claude-skills",
+  "keywords": [
+    "marketing",
+    "branding",
+    "video",
+    "design",
+    "presentations"
+  ],
   "license": "MIT"
 }

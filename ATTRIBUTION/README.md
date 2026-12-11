@@ -14,7 +14,8 @@ Skills taken from this project:
 
 - ad-creative
 - brand-guidelines
-- cinematic-shot-prompting
+- cinematic-shot-prompting — originally by Peng Guo
+  (https://github.com/287523023qq-hue), MIT, distributed within that project
 - content-strategy
 - copywriting
 - design-system
@@ -54,7 +55,15 @@ Skills taken from this project:
 
 ## Changes made
 
-The skill folders were copied unmodified, including their bundled scripts and
-reference files. Only their location changed: each now sits directly under
-`plugins/rayan-skills/skills/<name>/` rather than inside its original plugin.
-No `SKILL.md` content was edited.
+The skill folders were copied with their bundled scripts and reference files.
+Each now sits directly under `plugins/rayan-skills/skills/<name>/` rather than
+inside its original plugin. No `SKILL.md` content was edited.
+
+Two reductions were made so the marketplace would sync:
+
+- `canvas-design`: the bundled font set was cut from 54 TTF files to 8
+  (one representative face per category), with the OFL notices for the
+  retained families kept. The skill fetches other fonts when it needs them.
+- `cinematic-shot-prompting`: its own `.claude-plugin/plugin.json` was
+  removed. In its source project the skill was also packaged as a standalone
+  plugin; kept here, that manifest would nest a plugin inside this one.

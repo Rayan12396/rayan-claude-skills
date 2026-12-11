@@ -1,0 +1,11 @@
+{
+  "name": "rayan-skills",
+  "description": "A bundle of custom skills",
+  "version": "0.1.0",
+  "author": {
+    "name": "Rayan12396",
+    "url": "https://github.com/Rayan12396"
+  },
+  "repository": "https://github.com/Rayan12396/claude-skills",
+  "license": "MIT"
+}

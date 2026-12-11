@@ -1,0 +1,15 @@
+{
+  "name": "rayan-skills-marketplace",
+  "description": "Rayan's personal collection of Claude skills",
+  "owner": {
+    "name": "Rayan12396",
+    "url": "https://github.com/Rayan12396"
+  },
+  "plugins": [
+    {
+      "name": "rayan-skills",
+      "source": "./plugins/rayan-skills",
+      "description": "A bundle of custom skills"
+    }
+  ]
+}
